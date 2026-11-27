@@ -1,0 +1,6 @@
+{
+  "name": "KTM 390 – Ultimate 3D Bike Simulator",
+  "description": "Interactive 3D KTM 390 Duke motorcycle physics simulator with realistic engine acoustics, 6-speed gearbox, dynamic weather, traffic, and multiple camera views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
